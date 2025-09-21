@@ -1,0 +1,33 @@
+{
+  "name": "toolapp",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/wisnshaftler/toolapp#readme",
+  "bugs": {
+    "url": "https://github.com/wisnshaftler/toolapp/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wisnshaftler/toolapp.git"
+  },
+  "license": "ISC",
+  "author": "wisnshaftler",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@shopify/admin-api-client": "^1.1.1",
+    "@shopify/shopify-api": "^12.0.0",
+    "@shopify/shopify-app-express": "^6.0.0",
+    "axios": "^1.12.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "mysql2": "^3.15.0",
+    "prisma": "^6.16.2",
+    "winston": "^3.17.0",
+    "winston-daily-rotate-file": "^5.0.0"
+  }
+}

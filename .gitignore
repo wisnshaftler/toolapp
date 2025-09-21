@@ -1,0 +1,65 @@
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Shopify API OAuth tokens and credentials
+.env
+.env.*
+
+# Build directories
+dist/
+build/
+
+# Temporary files
+*.tmp
+*.swp
+
+# Local environment and OS files
+.DS_Store
+Thumbs.db
+*.log
+
+# NPM cache
+.npm/
+
+# IDE specific
+.idea/
+.vscode/
+*.iml
+
+# Shopify specific files
+/shopify-app.db   # SQLite database file if you're using it locally
+/local.json       # Local Shopify CLI file
+/shopify-cli-cache/  # Shopify CLI cache folder
+
+# Coverage reports (if testing is enabled)
+coverage/
+
+# ESLint/Prettier cache
+.eslintcache
+.prettiercache
+
+# Lock files (if using one package manager, exclude the others)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Optional: Generated public files (customize if necessary)
+public/assets/
+public/scripts/
+public/styles/
+
+
+
+# TOML configuration files
+/*.toml
+
+# Ngrok executable
+ngrok.exe
+ngrok.yml
+.shopify
